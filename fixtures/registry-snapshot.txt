@@ -1,0 +1,28 @@
+# crates.io registry snapshot, fetched 2026-12-31 AKST (2027-01-01 UTC)
+# source: https://crates.io/api/v1/crates/<name> (max_version + versions list)
+# honest-core max_version 0.1.4; versions 0.1.0-0.1.4
+honest-core 0.1.4
+honest-core 0.1.3
+honest-core 0.1.2
+honest-core 0.1.1
+honest-core 0.1.0
+# receipt-ledger max_version 0.2.3; versions 0.1.0, 0.2.0, 0.2.2, 0.2.3
+receipt-ledger 0.2.3
+receipt-ledger 0.2.2
+receipt-ledger 0.2.0
+receipt-ledger 0.1.0
+# determinism-cert max_version 0.2.0 (Rust crate; MSRV 1.75)
+determinism-cert 0.2.0
+determinism-cert 0.1.4
+determinism-cert 0.1.3
+# manifest-audit-verifier max_version 0.1.1
+manifest-audit-verifier 0.1.1
+manifest-audit-verifier 0.1.0
+# constraint-vacuity-lint max_version 0.1.0
+constraint-vacuity-lint 0.1.0
+# transitive pins (from published manifests / resolved lock)
+weight-journal 0.1.2
+dyadic-exact 0.1.0
+constraint-gate 0.1.0
+polyglot-conformance 0.1.1
+polyglot-conformance 0.1.0

@@ -1,0 +1,11 @@
+MAV2
+# Frozen transcript spec + pre-registration + toy fixture corpus.
+# Local-evidence pass: verified with registry=None (digest + tree checks).
+# The subject crate is unpublished at freeze time; organ versions are checked
+# in MAV2-ORGANS.mav against registry-snapshot.txt (separate registry pass).
+manifest fiat-shamir-binding-lint@0.1.0
+schema manifest-audit-verifier/manifest/v2
+generated_ms 1798784564000
+provides fiat-shamir-binding-lint@0.1.0 artifact SPEC-FSB1.md sha256 a75b9ae86656d6dd74bd7dc7f66787dd213e06ce0f88d5527fd81f7da81330ff schema fsb1/spec/v1
+provides fiat-shamir-binding-lint@0.1.0 artifact PRE-REGISTRATION.md sha256 2b8e8b055b7aab1bb32cb1bb8a3e90dc77c6534fce0ee10c984ba980591f0250 schema fsb1/prereg/v1
+tree corpus root=fixtures/corpus files=24 sha256=b0e268cfdf0a4d0dd4029d0c62d15fed1fecc1250470606fa6d18cdae993e214

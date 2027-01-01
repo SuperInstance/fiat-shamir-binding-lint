@@ -1,0 +1,19 @@
+MAV2
+# Organ versions composed by fiat-shamir-binding-lint 0.1.0, verified against
+# the crates.io snapshot fetched 2026-12-31 (registry-snapshot.txt).
+# honest-core resolves to 0.1.2 (forced by receipt-ledger 0.2.3's exact pin);
+# registry max is 0.1.4 (prose/metadata-only delta; sha256/chain/cert/verdict
+# sources byte-identical between 0.1.2 and 0.1.4).
+manifest fiat-shamir-binding-lint@0.1.0
+schema manifest-audit-verifier/manifest/v2
+generated_ms 1798784564000
+declares honest-core@=0.1.2 artifact organ/honest-core
+declares honest-core@=0.1.4 artifact organ/honest-core-max
+declares receipt-ledger@=0.2.3 artifact organ/receipt-ledger
+declares determinism-cert@=0.2.0 artifact organ/determinism-cert
+declares manifest-audit-verifier@=0.1.1 artifact organ/manifest-audit-verifier
+declares constraint-vacuity-lint@=0.1.0 artifact organ/constraint-vacuity-lint
+declares weight-journal@=0.1.2 artifact organ/weight-journal
+declares dyadic-exact@=0.1.0 artifact organ/dyadic-exact
+declares constraint-gate@=0.1.0 artifact organ/constraint-gate
+declares polyglot-conformance@=0.1.1 artifact organ/polyglot-conformance
